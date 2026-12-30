@@ -1,0 +1,6 @@
+obj/
+.vs/
+*.pdb
+*.user
+*.suo
+**/bin/Release/
